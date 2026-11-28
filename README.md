@@ -97,6 +97,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 27-11-2026 · El último latido de una estrella moribunda, IRAS 06530-0213, ALMA (short48, 3D realista) · programado 20:30
 - 28-11-2026 · Cerdo de mar: bacteria Abyssoplasma bajo su piel, Universidad de Tokio (short49, 3D realista abisal) · programado 11:00
 - 28-11-2026 · Agujero negro primordial del tamaño de un átomo que destruye una estrella, MIT (short50, 3D realista) · programado 19:00
+- 29-11-2026 · El colmillo del narval: dos hélices opuestas, Nature Communications (short51, 3D realista ártico + rayos X) · programado 11:00
+- 29-11-2026 · Un positrón atrapado durante meses, Northwestern (short52, 3D realista de laboratorio) · programado 19:00 (subida a YouTube pendiente del reinicio del límite diario de vidIQ)
 
 ## Montaje (≈ 50 min por Short en render)
 
