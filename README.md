@@ -99,6 +99,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 28-11-2026 · Agujero negro primordial del tamaño de un átomo que destruye una estrella, MIT (short50, 3D realista) · programado 19:00
 - 29-11-2026 · El colmillo del narval: dos hélices opuestas, Nature Communications (short51, 3D realista ártico + rayos X) · programado 11:00
 - 29-11-2026 · Un positrón atrapado durante meses, Northwestern (short52, 3D realista de laboratorio) · programado 19:00
+- 30-11-2026 · El área de Wernicke también produce el habla, UCSF/Science (short53, 3D realista de cerebro) · programado 14:30
+- 30-11-2026 · Vaticinaria gulicola, la almeja que vive en el esófago de un erizo abisal, ZooKeys (short54, 3D realista abisal + rayos X) · programado 20:30
 
 ## Montaje (≈ 50 min por Short en render)
 
