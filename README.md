@@ -103,6 +103,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 30-11-2026 · Vaticinaria gulicola, la almeja que vive en el esófago de un erizo abisal, ZooKeys (short54, 3D realista abisal + rayos X) · programado 20:30
 - 01-12-2026 · LAP1-B, la galaxia químicamente más primitiva (240 veces menos oxígeno que el Sol), JWST/Nature (short55, 3D realista espacial) · programado 14:30
 - 01-12-2026 · Tordos sargento que golpean maquetas de culebra toro pero casi no tocan las de cascabel, Oregon State/Behavioral Ecology (short56, tilt-shift; tordos con alas de plumas y vuelo completo) · programado 20:30
+- 02-12-2026 · Puercoespín enano mexicano que brilla en 3 colores bajo luz UV, ECOSUR/Neotropical Biology and Conservation (short57, 3D realista: bosque nocturno, linterna UV; primero se hizo en lowpoly-island y Rubén pidió pasarlo a 3D realista) · programado 14:30
+- 02-12-2026 · Hera ve el cráter del tamaño de un estadio que dejó DART en Dimorfos, ESA (short58, 3D realista espacial) · programado 20:30
 
 ## Montaje (≈ 50 min por Short en render)
 
