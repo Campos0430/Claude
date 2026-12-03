@@ -105,6 +105,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 01-12-2026 · Tordos sargento que golpean maquetas de culebra toro pero casi no tocan las de cascabel, Oregon State/Behavioral Ecology (short56, tilt-shift; tordos con alas de plumas y vuelo completo) · programado 20:30
 - 02-12-2026 · Puercoespín enano mexicano que brilla en 3 colores bajo luz UV, ECOSUR/Neotropical Biology and Conservation (short57, 3D realista: bosque nocturno, linterna UV; primero se hizo en lowpoly-island y Rubén pidió pasarlo a 3D realista) · programado 14:30
 - 02-12-2026 · Hera ve el cráter del tamaño de un estadio que dejó DART en Dimorfos, ESA (short58, 3D realista espacial) · programado 20:30
+- 03-12-2026 · Un Nobel de 1961 (Békésy, código de lugar) y los graves que vibran sincronizados en la cóclea de cobayas, OHSU/Science Advances (short60, white-model: cóclea blanca con proyección de luz) · programado 14:30
+- 03-12-2026 · La estrella zombi de la supernova de 1181 (Pa 30), collares de nudos vistos por Gemini Norte, ApJ (short59, 3D realista espacial) · programado 20:30
 
 ## Montaje (≈ 50 min por Short en render)
 
