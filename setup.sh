@@ -8,4 +8,5 @@ cp "$K"/tools/transcribe.py "$K"/tools/align.py /home/claude/
 python3 -c "import faster_whisper" 2>/dev/null || pip install --break-system-packages -q faster-whisper
 python3 -c "import scipy, numpy" 2>/dev/null || pip install --break-system-packages -q scipy numpy
 which ffmpeg >/dev/null || (apt-get install -y -q ffmpeg >/dev/null 2>&1 || true)
+mkdir -p ~/.claude/skills ~/.claude/youtube; cp -r "$K"/skills/yt-* ~/.claude/skills/; cp "$K"/youtube/voice.md ~/.claude/youtube/voice.md
 echo "setup ok"

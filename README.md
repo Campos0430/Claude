@@ -15,6 +15,21 @@ Este repo contiene todo lo necesario para que una sesión nueva produzca Shorts 
 
 **Horas de publicación** (Europa/Madrid): entre semana **14:30** y **20:30**; sábados y domingos **11:00** y **19:00**. Si un día ya pasó la primera hora, usar la siguiente franja libre.
 
+## youtube-agent-skill (obligatorio desde el 03-12-2026, petición de Rubén)
+
+Rubén pidió usar los skills de [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT). Están copiados en `skills/yt-*` (licencia en `skills/LICENSE-youtube-agent-skill`); `setup.sh` los instala en `~/.claude/skills/` y copia el perfil de voz `youtube/voice.md` a `~/.claude/youtube/voice.md`. Antes de cada paso, leer el `SKILL.md` del skill correspondiente. **Las reglas de Rubén de este README mandan si chocan con un skill** (p. ej. el final lleva pregunta + línea de suscripción aunque `/yt-script` pida «una sola petición»; la portada admite hasta 4 palabras aunque `/yt-package` prefiera 3).
+
+Adaptación al español (hecha el 03-12-2026): `hookscore.py` y `title.py` solo entendían inglés (todo daba WEAK y «Unclassified»). Se añadieron listas en español (números escritos con letras, tuteo, palabras de riesgo y de curiosidad, palabras vacías) y patrones `match_es` para las 21 fórmulas de `hooks.json`. Sigue siendo una heurística: una nota baja es motivo para mirar otra vez, no para descartar.
+
+Cómo encaja en el flujo diario:
+- **Elegir temas** (opcional, si hay créditos): `/yt-viral` con datos de `vidiq_outliers`/`vidiq_channel_videos` pasados a `swipe.py` (multiplicador sobre la mediana de cada canal). No usar `yt-dlp` (la red del sandbox lo bloquea) ni sesiones con credenciales.
+- **Guion** → `/yt-script`: escribir 5 ganchos con las 21 fórmulas, puntuarlos con `python3 -I ~/.claude/skills/yt-script/hookscore.py ganchos.txt`, usar el mejor y mandar a Rubén los dos mejores con su nota y la fórmula. Marcar cada bloque del guion con `[EN PANTALLA: …]` (sirve luego para el TREATMENT y el montaje).
+- **Títulos y portada** → `/yt-package`: escribir 10 títulos, pasarlos por `python3 -I ~/.claude/skills/yt-package/title.py titulos.txt --thumb "TEXTO PORTADA"` y mandar los 3 mejores con su nota y el problema de cada uno. La portada no repite palabras del título (misma promesa, otras palabras), ≤ 60 caracteres en el título y el sujeto dentro de los 40 primeros (feed del móvil).
+- **Descripción** → `/yt-seo`: las dos primeras líneas dicen qué da el vídeo con las palabras que alguien buscaría; escribir las 3 búsquedas que debería ganar y comprobar que sus palabras están en el título y en esas dos líneas; como mucho 15 etiquetas (`tags` en el destino YOUTUBE del borrador de vidIQ), solo de desambiguación.
+- **Comentario fijado y respuestas** → `/yt-comment`: al día siguiente, leer comentarios (`vidiq_video_comments`), clasificarlos en preguntas / correcciones / elogios / provocaciones, proponer respuestas de < 30 palabras y cuál fijar. Responder solo con el «ok» de Rubén.
+- **Retención** → `/yt-retention` cuando Rubén pase el CSV de retención de YouTube Studio. `/yt-audit` y `/yt-plan` solo si los pide. `/yt-shorts`, `/yt-edit` y `/yt-chapters` no aplican (no hay vídeos largos).
+- La «puerta» de los skills («ship it, or change it?») ya es nuestra regla: nada se publica sin el «ok» de Rubén.
+
 ## Inicios más impactantes (petición de Rubén, 28-11-2026: obligatorio)
 
 Objetivo: que el espectador se intrigue en los 3 primeros segundos y se quede hasta el final. Revisar estas reglas antes de escribir el guion y antes de montar.
