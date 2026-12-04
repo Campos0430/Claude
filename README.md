@@ -122,6 +122,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 02-12-2026 · Hera ve el cráter del tamaño de un estadio que dejó DART en Dimorfos, ESA (short58, 3D realista espacial) · programado 20:30
 - 03-12-2026 · Un Nobel de 1961 (Békésy, código de lugar) y los graves que vibran sincronizados en la cóclea de cobayas, OHSU/Science Advances (short60, white-model: cóclea blanca con proyección de luz) · programado 14:30
 - 03-12-2026 · La estrella zombi de la supernova de 1181 (Pa 30), collares de nudos vistos por Gemini Norte, ApJ (short59, 3D realista espacial) · programado 20:30
+- 04-12-2026 · Chaetoderma shenloong y sus dracosferas («bolas de dragón»: orgánulo de más de 20 membranas lleno de bacterias), HKUST/Nature Communications (short62, 3D realista: corte del lodo + interior de la célula; Rubén pidió rehacer el gusano porque no se veía bien: animal entero en madriguera vertical, y ojo con el orden de los triángulos en tubos propios, que estaban del revés) · programado 14:30 · YouTube 8QHlszjPygs
+- 04-12-2026 · Gaia DR4: 23 agujeros negros dormidos nuevos (26 en total), el más cercano a ~650 años luz, ESA (short61, 3D realista espacial) · programado 20:30 · YouTube cI-ptNW8bSo
 
 ## Montaje (≈ 50 min por Short en render)
 
