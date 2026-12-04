@@ -125,6 +125,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 03-12-2026 · La estrella zombi de la supernova de 1181 (Pa 30), collares de nudos vistos por Gemini Norte, ApJ (short59, 3D realista espacial) · programado 20:30
 - 04-12-2026 · Chaetoderma shenloong y sus dracosferas («bolas de dragón»: orgánulo de más de 20 membranas lleno de bacterias), HKUST/Nature Communications (short62, 3D realista: corte del lodo + interior de la célula; Rubén pidió rehacer el gusano porque no se veía bien: animal entero en madriguera vertical, y ojo con el orden de los triángulos en tubos propios, que estaban del revés) · programado 14:30 · YouTube 8QHlszjPygs
 - 04-12-2026 · Gaia DR4: 23 agujeros negros dormidos nuevos (26 en total), el más cercano a ~650 años luz, ESA (short61, 3D realista espacial) · programado 20:30 · YouTube cI-ptNW8bSo
+- 05-12-2026 · Amelia y Lisha, gorilas medio hermanas que forman una «escalera viviente» para esquivar una barrera eléctrica, Universidad de Tel Aviv/Primates (short63, 3D realista con tramo de cámara de seguridad) · programado 11:00 · YouTube RDgFtCIfXi0
+- 05-12-2026 · Tromerosaurus solumons, tiranosaurio de Alberta que perdió medio brazo en vida y sobrevivió, Journal of Vertebrate Paleontology (short64, 3D realista + rayos X; Rubén pidió rehacer el dinosaurio: cuerpo con volumen, muslos integrados, patas apoyadas en el suelo, cabeza de tiranosaurio y animal entero en los planos generales) · programado 19:00
 
 ## Montaje (≈ 50 min por Short en render)
 
