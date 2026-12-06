@@ -128,8 +128,8 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 04-12-2026 · Gaia DR4: 23 agujeros negros dormidos nuevos (26 en total), el más cercano a ~650 años luz, ESA (short61, 3D realista espacial) · programado 20:30 · YouTube cI-ptNW8bSo
 - 05-12-2026 · Amelia y Lisha, gorilas medio hermanas que forman una «escalera viviente» para esquivar una barrera eléctrica, Universidad de Tel Aviv/Primates (short63, 3D realista con tramo de cámara de seguridad) · programado 11:00 · YouTube RDgFtCIfXi0
 - 05-12-2026 · Tromerosaurus solumons, tiranosaurio de Alberta que perdió medio brazo en vida y sobrevivió, Journal of Vertebrate Paleontology (short64, 3D realista + rayos X; Rubén pidió rehacer el dinosaurio: cuerpo con volumen, muslos integrados, patas apoyadas en el suelo, cabeza de tiranosaurio y animal entero en los planos generales) · programado 19:00 · YouTube o07Z-EtUyxU
-- 06-12-2026 · Matalotes azules de 130 años en el río Misuri: otolitos y carbono 14 de las bombas, Communications Biology (short65, 3D realista submarino + laboratorio del otolito) · programado 11:00
-- 06-12-2026 · Welopōʻai, el trío de estrellas que no debería existir a 28 años luz (enana roja + 2 enanas blancas), Astronomy & Astrophysics (short66, 3D realista espacial + cúpula de Gemini Norte) · programado 19:00
+- 06-12-2026 · Matalotes azules de 130 años en el río Misuri: otolitos y carbono 14 de las bombas, Communications Biology (short65, 3D realista submarino + laboratorio del otolito) · programado 11:00 · YouTube RTiesr9UhdU
+- 06-12-2026 · Welopōʻai, el trío de estrellas que no debería existir a 28 años luz (enana roja + 2 enanas blancas), Astronomy & Astrophysics (short66, 3D realista espacial + cúpula de Gemini Norte) · programado 19:00 · YouTube vvBctcGi9oI
 
 ## Montaje (≈ 50 min por Short en render)
 
