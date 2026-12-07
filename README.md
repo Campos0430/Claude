@@ -80,6 +80,10 @@ Petición de Rubén: **todos los vídeos se hacen con las plantillas de vídeo d
 6c. **Ojos, boca y aletas pegados al cuerpo y visibles al moverse** (petición de Rubén, 06-12-2026: obligatorio): en animales hechos por código, los ojos, la boca y las aletas tienen que ir sobre la piel (no dentro del volumen del cuerpo) y deformarse con el mismo movimiento (p. ej. la misma ondulación del nado en el shader: hornear la posición en la geometría con `geometry.translate` para que el `position` del shader esté en el espacio del cuerpo). En el short65 los ojos quedaron dentro de la cabeza y la ondulación los tapaba. Comprobar en varios fotogramas de un plano en movimiento (no en uno solo) que el ojo se ve siempre.
 7. Revisar con hojas de fotogramas antes y después de renderizar; reencodar a <95 MB (`-c:a copy`) si hay que subirlo a GitHub.
 
+## Fotos reales como recorte (petición de Rubén, 06-12-2026)
+
+Rubén quiere, en los vídeos que lo necesiten, imágenes reales «como si fueran un recorte» para enseñar cómo es de verdad: tarjeta con borde blanco, algo girada, con sombra y cinta, y rótulo «Foto real · fuente» (o «Ilustración · fuente» si no es foto). Código: `cutout()` en `lemo/clipper3d/p4_overlay.js`. El proxy del sandbox bloquea Wikimedia y la NASA (403): si no se pueden descargar, pedir a Rubén que suba las imágenes al chat (y el autor/licencia de las de Commons).
+
 ## Temas ya publicados (no repetir)
 
 Actualizar esta lista cada vez que un Short se publique o programe (fecha · tema). Si vidIQ no tiene créditos, esta lista es la referencia. Es posible que falten Shorts antiguos: ante la duda, preguntar a Rubén antes de producir.
@@ -130,6 +134,9 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 05-12-2026 · Tromerosaurus solumons, tiranosaurio de Alberta que perdió medio brazo en vida y sobrevivió, Journal of Vertebrate Paleontology (short64, 3D realista + rayos X; Rubén pidió rehacer el dinosaurio: cuerpo con volumen, muslos integrados, patas apoyadas en el suelo, cabeza de tiranosaurio y animal entero en los planos generales) · programado 19:00 · YouTube o07Z-EtUyxU
 - 06-12-2026 · Matalotes azules de 130 años en el río Misuri: otolitos y carbono 14 de las bombas, Communications Biology (short65, 3D realista submarino + laboratorio del otolito) · programado 11:00 · YouTube RTiesr9UhdU
 - 06-12-2026 · Welopōʻai, el trío de estrellas que no debería existir a 28 años luz (enana roja + 2 enanas blancas), Astronomy & Astrophysics (short66, 3D realista espacial + cúpula de Gemini Norte) · programado 19:00 · YouTube vvBctcGi9oI
+
+- 07-12-2026 · Colibrí rufo de unos 3 g que voló 6.526 km de Alabama a Alaska en 38 días, transmisor solar BlūMorpho de 0,06 g leído por Bluetooth, Universidad de Memphis/Ecology and Evolution (short67, 3D realista: jardín + globo con la ruta; foto real de Commons como recorte) · programado 14:30 · YouTube icnSGkKokZE
+- 07-12-2026 · Europa Clipper roza la Tierra (3.228 km, 3-12-2026) como tirachinas gravitatorio rumbo a Europa, NASA (short68, 3D realista espacial + corte de Europa; recortes: ilustración NASA/JPL y Europa real de Galileo) · programado 20:30 · YouTube v49Oy5uKNJM
 
 ## Montaje (≈ 50 min por Short en render)
 
