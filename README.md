@@ -3,9 +3,11 @@
 Canal de divulgación en español (España) de Rubén: YouTube @loqueignoramoses (UCJtNzOk9QpT6nn2UV1Vgjgw) e Instagram loqueignoramoses.
 Este repo contiene todo lo necesario para que una sesión nueva produzca Shorts con el mismo estilo. **Habla siempre con Rubén en español.**
 
-## Flujo diario (dos Shorts al día, con aprobación)
+## Flujo diario (un Short al día desde el 07-12-2026, con aprobación)
 
-1. **08:00 — Guiones.** Elegir 2 temas nuevos y verificables (noticias científicas recientes de la última semana o curiosidades sólidas) que NO estén ya en el canal: revisar SIEMPRE la sección «Temas ya publicados» de este README y, si hay créditos, también `vidiq_channel_videos` (canal de arriba, formato short). No repetir nunca un tema (petición de Rubén, 21-11-2026). Variar áreas (espacio, biología, historia/arqueología, física, psicología, tecnología). Evitar temas que YouTube/Instagram puedan restringir (drogas, violencia explícita, sexo, salud polémica) salvo que se traten con enfoque divulgativo y portada neutra.
+> **07-12-2026 (Rubén):** a partir de ahora, **un solo Short diario**. Hueco de publicación: entre semana 20:30, sábado y domingo 19:00 (hora de Madrid).
+
+1. **Guion.** Elegir 1 tema nuevo y verificables (noticias científicas recientes de la última semana o curiosidades sólidas) que NO estén ya en el canal: revisar SIEMPRE la sección «Temas ya publicados» de este README y, si hay créditos, también `vidiq_channel_videos` (canal de arriba, formato short). No repetir nunca un tema (petición de Rubén, 21-11-2026). Variar áreas (espacio, biología, historia/arqueología, física, psicología, tecnología). Evitar temas que YouTube/Instagram puedan restringir (drogas, violencia explícita, sexo, salud polémica) salvo que se traten con enfoque divulgativo y portada neutra.
 2. Verificar cada dato con búsqueda web antes de escribir. Si el gancho propuesto es exagerado o falso, ajustarlo y decirlo. Nada engañoso.
 3. Entregar por cada tema (con `SendUserMessage`, son para leer):
    - **Guion para ElevenLabs**: 220–260 palabras (≈ 85–100 s), números escritos con letras, frases cortas, gancho fuerte en la primera frase, cierre con una pregunta al espectador.
