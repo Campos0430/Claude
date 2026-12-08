@@ -139,7 +139,7 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 
 - 07-12-2026 · Colibrí rufo de unos 3 g que voló 6.526 km de Alabama a Alaska en 38 días, transmisor solar BlūMorpho de 0,06 g leído por Bluetooth, Universidad de Memphis/Ecology and Evolution (short67, 3D realista: jardín + globo con la ruta; foto real de Commons como recorte) · programado 14:30 · YouTube icnSGkKokZE
 - 07-12-2026 · Europa Clipper roza la Tierra (3.228 km, 3-12-2026) como tirachinas gravitatorio rumbo a Europa, NASA (short68, 3D realista espacial + corte de Europa; recortes: ilustración NASA/JPL y Europa real de Galileo) · programado 20:30 · YouTube v49Oy5uKNJM
-- 08-12-2026 · Homo erectus vivió en la selva tropical del sur de China hasta hace ~184.000 años: 8 dientes de las cuevas de Baxian y Naxian (Guangxi), 5 métodos de datación, esmalte = orangutanes, estroncio hacia el norte de Vietnam, Nature (short69, 3D realista: vuelo kárstico con río, cueva, premolar paramétrico, rayos X, globo; código en lemo/erectus3d) · programado 20:30
+- 08-12-2026 · Homo erectus vivió en la selva tropical del sur de China hasta hace ~184.000 años: 8 dientes de las cuevas de Baxian y Naxian (Guangxi), 5 métodos de datación, esmalte = orangutanes, estroncio hacia el norte de Vietnam, Nature (short69, 3D realista: vuelo kárstico con río, cueva, premolar paramétrico, rayos X, globo; código en lemo/erectus3d) · programado 20:30 · YouTube nQ2WV_J6kY8 (portada pendiente: vidIQ sin créditos)
 
 ## Montaje (≈ 50 min por Short en render)
 
