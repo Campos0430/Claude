@@ -141,6 +141,7 @@ Actualizar esta lista cada vez que un Short se publique o programe (fecha · tem
 - 07-12-2026 · Europa Clipper roza la Tierra (3.228 km, 3-12-2026) como tirachinas gravitatorio rumbo a Europa, NASA (short68, 3D realista espacial + corte de Europa; recortes: ilustración NASA/JPL y Europa real de Galileo) · programado 20:30 · YouTube v49Oy5uKNJM
 - 08-12-2026 · Homo erectus vivió en la selva tropical del sur de China hasta hace ~184.000 años: 8 dientes de las cuevas de Baxian y Naxian (Guangxi), 5 métodos de datación, esmalte = orangutanes, estroncio hacia el norte de Vietnam, Nature (short69, 3D realista: vuelo kárstico con río, cueva, premolar paramétrico, rayos X, globo; código en lemo/erectus3d) · programado 20:30 · YouTube nQ2WV_J6kY8 (portada pendiente: vidIQ sin créditos)
 - 09-12-2026 · Karl ve los ojos de su gata Luna en caras humanas tras quitarle parte del lóbulo temporal derecho (palinopsia/prosopometamorfopsia), Dartmouth/Cortex (short70, 3D de dibujos amables: personajes redondos, Luna gata atigrada, salón pastel; la primera versión con bustos de escayola a Rubén le dio miedo: evitar caras humanas realistas o de maniquí) · programado 20:30 vía vidIQ · YouTube SPH8FFEWKUo (portada pendiente: vidIQ sin créditos, la pone Rubén)
+- 10-12-2026 · Las neuronas del calamar colibrí (Euprymna berryi) nacen fuera del cerebro: «fuentes neurales» (órganos de la cámara anterior) con dos chorros, al cerebro central y al lóbulo óptico; cerebro ×200 en meses, Harvard/Johns Hopkins/MBL, Science (short71, 3D realista: fondo de arena nocturno + cabeza en rayos X con células marcadas en verde; código en lemo/calamar3d) · programado 20:30 vía vidIQ · YouTube se0JlKZeh-s (portada pendiente: vidIQ sin créditos, la pone Rubén)
 
 ## Montaje (≈ 50 min por Short en render)
 
@@ -180,7 +181,7 @@ Montaje final: concat de `parts/q_*.mp4` + mix.wav, `libx264 -crf 20 -preset ver
 > - Si un destino trae `pacing.too_close`, ofrecer a Rubén la `suggestedPublishAt`.
 > - Plan gratis: 3 subidas a YouTube al día por vidIQ (se reinicia a medianoche del Pacífico). `vidiq_update_video_thumbnail` cuesta 5 créditos: sin créditos, avisar a Rubén de que ponga la portada él en YouTube Studio.
 > - 09-12-2026: subir el MP4 (`vidiq_video_upload` con url), crear el borrador y `vidiq_social_post_publish` cuestan 0 créditos aunque el saldo esté a 0; solo la portada (`vidiq_update_video_thumbnail`, 5) y `vidiq_channel_videos` (5) los necesitan.
-> - Mezcla: dejar el pico real en −2,2 dB antes del AAC (con −1,5 el AAC llegó a +0,1 dBFS).
+> - Mezcla: dejar el pico real en −2,2 dB antes del AAC (con −1,5 el AAC llegó a +0,1 dBFS). 09-12-2026: con `tools/mix.sh` (−2,4 dB) el AAC del short71 llegó a +0,7 dBFS; se arregló con `lowpass=f=15500` + `alimiter=limit=0.62` dos veces (con sobremuestreo a 192 kHz) y ajuste a −14 LUFS: −3,8 dB tras el AAC.
 
 1. Subir el MP4 a la rama `videos` de este repo y usar la URL raw pública:
    `https://raw.githubusercontent.com/Campos0430/claude/videos/<archivo>.mp4` → `vidiq_video_upload` (url) → uploadId.
