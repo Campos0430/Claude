@@ -1,0 +1,9 @@
+Tu sed se apaga antes de que el agua llegue a tu sangre. Y quien la apaga no es el agua: es tu garganta.
+El agua tarda varios minutos en empezar a pasar a la sangre, y hasta dos horas en repartirse por el cuerpo. Pero la sed se calma en segundos.
+En la Universidad Nacional de Seúl lo han probado en ratones. En su cerebro hay neuronas de la sed, en el órgano subfornical, y se callan en cuanto el ratón traga.
+Pero lo raro viene ahora: se callaban incluso con agua salada, o tragando en seco.
+La clave es un sensor de presión, PIEZO dos, que nota cada trago y avisa al cerebro.
+Y en personas, cuatro sorbos pequeños quitaban más la sed que retener el agua en la boca.
+Sirve de freno: beber de más diluye el sodio de la sangre.
+¿Tú bebes a tragos grandes o a sorbitos?
+Cada día, una cosa que la ciencia acaba de descubrir: sígueme para la de mañana.
