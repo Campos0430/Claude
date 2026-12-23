@@ -1,0 +1,5 @@
+Voz: ElevenLabs (eleven_v4), voz clonada «Yo» de Rubén.
+Motor: three.js r170 (MIT). Plantillas y método: Lemo-Opuscar (MIT), https://github.com/lemomo-ai/lemo-opuscar
+Fuentes tipográficas: Montserrat e Inter (SIL OFL 1.1).
+Música y efectos: síntesis propia (audio/sound.py).
+Datos: Bécsy, Raffai, Haiman, Budai y Frei, MNRAS 550(4), 2026 (arXiv:2605.04781); Merritt et al. 2007 (arXiv:0708.0771).
