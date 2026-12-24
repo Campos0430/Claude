@@ -1,0 +1,4 @@
+- 61 % del ADN, 28 cortes, 7→14 cromosomas, 12 células, ~30 células, 3 % de genes, 2 células con copia completa (inferido germinales): Warwick 17-12-2026; EurekAlert 1156455; bioRxiv 2026.08.27.747507; PNAS 10.1073/pnas.2632821123 (16-12-2026).
+- A 12 células: 4 núcleos conservan todo y 8 ya no (bioRxiv). Los restos quedan en cuerpos tipo micronúcleo fuera del núcleo.
+- Hembras 0,98–1,21 mm (Kanzaki 2017, Sci Rep). Espermatozoides de nematodo: ameboides, sin flagelo.
+- Oscheius tipulae: ~0,6 % (Warwick).
