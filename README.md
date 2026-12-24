@@ -82,6 +82,18 @@ Petición de Rubén: **todos los vídeos se hacen con las plantillas de vídeo d
 6c. **Ojos, boca y aletas pegados al cuerpo y visibles al moverse** (petición de Rubén, 06-12-2026: obligatorio): en animales hechos por código, los ojos, la boca y las aletas tienen que ir sobre la piel (no dentro del volumen del cuerpo) y deformarse con el mismo movimiento (p. ej. la misma ondulación del nado en el shader: hornear la posición en la geometría con `geometry.translate` para que el `position` del shader esté en el espacio del cuerpo). En el short65 los ojos quedaron dentro de la cabeza y la ondulación los tapaba. Comprobar en varios fotogramas de un plano en movimiento (no en uno solo) que el ojo se ve siempre.
 7. Revisar con hojas de fotogramas antes y después de renderizar; reencodar a <95 MB (`-c:a copy`) si hay que subirlo a GitHub.
 
+## Lemo-Opuscar «pro» (obligatorio desde el 24-12-2026, petición de Rubén: «con Lemo-Opuscar y mejorados al máximo»)
+
+Los Shorts se siguen montando con Lemo-Opuscar, pero siempre con estas mejoras (módulos en `lemo/pro/`, ejemplo completo en `lemo/tetrapro3d/`; copiar `lemo/pro` como `pro/` dentro del proyecto y sus fuentes a `fonts/`):
+- **Enfoque de cine** (`pro/post.js`): `const develop = createPost(renderer, scene, cam, W, H)` sustituye a `composer.render()`. Por plano: `foc` = distancia de la cámara al objetivo y `ap` (≈ 0,6 primeros planos, 0,3 planos medios, 0,03–0,06 esquemas con rayos o líneas finas). `exp` ≈ 1,5 con los materiales de siempre. Lo transparente no escribe profundidad y sale borroso: añadir una copia con `colorWrite:false, transparent:true, renderOrder:20` (ver `DEPTHM` en `p2_sets.js`).
+- **Subtítulos palabra a palabra** (`pro/captions.js`): sustituyen a `subs()`; el color de la palabra activa cambia por sección. Entonces, menos rótulos grandes.
+- **Color físico** (`pro/optics.js`): color de láminas y películas finas calculado (alas, escamas, nácar, pompas), con las medidas reales del estudio.
+- **Animales con piel de verdad** (`pro/tetra.js`): escamas instanciadas una a una, aletas con radios, ojo con iris y reflejo. Para otro pez, cambiar los perfiles `PT/PB/PW` y `marks()`; para pelo o plumas, el mismo sistema de piezas instanciadas sobre la superficie. `setEnv()` da el color del agua o del entorno a todos los reflejos.
+- **Título del gancho dentro de la escena**, detrás del protagonista y dándole luz (`SIGN`/`sign()` en `p2_fish.js`); que se lea entero en el fotograma 0. Apagar el degradado oscuro de arriba mientras está visible.
+- **Sonido** (`pro/score_ejemplo.py`): sala con reverberación, música que baja bajo la voz y sonidos que explican la idea. La banda se compone nueva en cada Short.
+- Comprobar siempre: nada demasiado oscuro ni zonas negras, rayos que no tapen ojos, rótulos que no pisen los subtítulos. Render ≈ 1 s/fotograma (≈ 15 min con 2 procesos).
+- Al unir los trozos, comprobar que están todos (número de fotogramas = duración × 30).
+
 ## Fotos reales como recorte (petición de Rubén, 06-12-2026)
 
 Rubén quiere, en los vídeos que lo necesiten, imágenes reales «como si fueran un recorte» para enseñar cómo es de verdad: tarjeta con borde blanco, algo girada, con sombra y cinta, y rótulo «Foto real · fuente» (o «Ilustración · fuente» si no es foto). Código: `cutout()` en `lemo/clipper3d/p4_overlay.js`. El proxy del sandbox bloquea Wikimedia y la NASA (403): si no se pueden descargar, pedir a Rubén que suba las imágenes al chat (y el autor/licencia de las de Commons).
