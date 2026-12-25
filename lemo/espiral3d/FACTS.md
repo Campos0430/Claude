@@ -1,0 +1,5 @@
+- arXiv:2612.37694 (22-12-2026, preprint, sin revisión por pares): Glazebrook, Sahu, Barone, Kacprzak, Lewis, Shajib, Skobe, et al. DCLS 0854-0424, primera «espiral de Einstein». arXiv no accesible desde la sesión: datos cruzados con globalresearchspace, SciQuest, Naked Science y Zamin.
+- z lente 0,856; luz de hace ~7.100 M de años; fuente ~10.800 M. Tres imágenes radiales de tres zonas de la galaxia del fondo.
+- Agujero negro ~23.000 M de soles (68 %: 16.000–30.000; otros modelos 27.000–59.000 M). Inactivo.
+- 2·Rs = 2·2,95 km·23e9 = 1,36e11 km; órbita de Neptuno 9,0e9 km de ancho → 15 (sin giro).
+- ~1 % de ~100.000 lentes futuras (Euclid, Rubin, Roman) → ~1.000 espirales.
