@@ -1,0 +1,6 @@
+(() => { const { FU, look, hook, shoot, big, txt, OX, ST, rig, FACE, V, toS, W, H, RICE, dust } = window.K; window.renderFrame(0); hook(0); FU.uTxt.value = 0; FU.uGlow.value = 0; dust(0,0,false);
+ const g = RICE.grain; FACE.add(g); g.position.set(2.25,-4.30,1.0); g.rotation.set(0,0,-.62); g.material.color.set('#b9b3a6'); g.material.sheen = 0; g.material.envMapIntensity = .5; g.scale.setScalar(1); g.material.opacity = 1; g.material.depthWrite = true; g.visible = true;
+ rig({ kd: [-.62,.74,.55], k: 6.6, ext: 6, at: [0,-.8,0], r: .8, rd: [1,-.2,.8], rc: '#ffb877', h: .38, env: .22 }); look(.9,-1.7,8.6,0,-.42,0,40); ST.ap = .02; ST.exp = 1.2; ST.bloom = .2; shoot();
+ const x = OX; x.clearRect(0,0,W,H); const gr = x.createLinearGradient(0,0,0,760); gr.addColorStop(0,'rgba(40,16,4,.72)'); gr.addColorStop(1,'rgba(40,16,4,0)'); x.fillStyle = gr; x.fillRect(0,0,W,760);
+ big(x,'1,5 mm',W/2,345,290,'#ffb84a',1); big(x,'VACÍA POR DENTRO',W/2,490,104,'#fff',1);
+ txt(x,'grano',215,1690,'800 72px Mont','#fff','center',1); txt(x,'de arroz',215,1768,'800 72px Mont','#fff','center',1); for (const [c,w] of [['rgba(28,14,6,.8)',20],['#fff',9]]) { x.strokeStyle = c; x.lineWidth = w; x.lineCap = x.lineJoin = 'round'; x.beginPath(); x.moveTo(395,1715); x.quadraticCurveTo(450,1724,510,1702); x.moveTo(482,1690); x.lineTo(514,1701); x.lineTo(493,1730); x.stroke(); } })()
