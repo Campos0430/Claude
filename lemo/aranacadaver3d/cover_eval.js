@@ -1,0 +1,3 @@
+(() => { const { look, shoot, big, txt, OX, ST, NRIG, SP, only, show, LEAF, W, H, ruler, HO, dim } = window.K; window.renderFrame(29.4); only(LEAF); show(SP,ruler); SP.scale.setScalar(.95); SP.pose({ t: 0 }); ruler.position.set(-2.66,.07,.25); ST.sh = 0; NRIG(-.2,{ k: 3.5, r: 1.9, ext: 8 }); look(1.1,-3.6,14.0,.66,.95,.4,40,.03); ST.ap = .04; ST.exp = 1.3; ST.foc = null; shoot();
+ const x = OX; x.clearRect(0,0,W,H); const gr = x.createLinearGradient(0,0,0,820); gr.addColorStop(0,'rgba(0,22,14,.80)'); gr.addColorStop(1,'rgba(0,22,14,0)'); x.fillStyle = gr; x.fillRect(0,0,W,820);
+ big(x,'NO ESTÁ',W/2,330,216,'#fff',1); big(x,'MUERTA',W/2,545,240,'#ffd34f',1); big(x,'9 mm',408,1665,138,'#b5f27c',1); })()
