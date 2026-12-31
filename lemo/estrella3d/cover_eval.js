@@ -1,0 +1,7 @@
+(() => { window.coverScene = k => { const { G, look, bh, RUSH, place, S1, fat, setL, V, ST } = k; G.uT.value = 2.2; look([0,.4,12],[0,.4,0],40,.16); bh([3.3,3.3,-22],1.9,.95,.22); RUSH.visible = true; RUSH.material.uniforms.uX.value = 31; RUSH.material.uniforms.uLen.value = 13; place(S1,[.42,-1.35,0],1.6,.36); S1.rotation.set(.3,1.1,0);
+  for (const [o,w,a] of [[0,190,.30],[.75,46,.8],[-.75,46,.8],[.3,30,.9],[-.35,30,.9],[.95,20,.8],[-.95,20,.8]]) { const l = fat(Array.from({ length: 40 },(_,i) => { const u = i/39; return [-14+14.42*u,-1.35+o*1.3-.9*(1-u)*(1-u),-.3-3*(1-u),u]; })); setL(l,{ uWd: w, uCol: [.40,.80,1.9], uHead: 1, uTail: .38, uA: a }); }
+  ST.exp = 1.5; ST.bloom = .55; };
+ window.coverText = (x,big,txt) => { const g = x.createLinearGradient(0,0,0,760); g.addColorStop(0,'rgba(4,5,22,.72)'); g.addColorStop(1,'rgba(4,5,22,0)'); x.fillStyle = g; x.fillRect(0,0,1080,760);
+  big(x,'25.000',540,400,330,'#fff',1); big(x,'KM/S',540,672,260,'#ffc23d',1);
+  const X = 210, Y = 1770; x.save(); x.fillStyle = 'rgba(6,8,28,.80)'; x.beginPath(); x.roundRect(X-62,Y-56,590,112,56); x.fill(); x.restore(); x.save(); x.lineWidth = 5; x.strokeStyle = '#fff'; x.beginPath(); x.arc(X,Y,30,0,7); x.stroke(); x.fillStyle = '#4fa8ff'; x.beginPath(); x.arc(X,Y,2.2,0,7); x.fill(); x.restore(); txt(x,'la Tierra, a escala',X+50,Y+16,'800 48px Mont','#fff','left',1); };
+ window.renderCover(); })()

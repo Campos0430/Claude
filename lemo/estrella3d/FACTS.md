@@ -1,0 +1,6 @@
+- S301, Nature 657:359 (19-08-2026), GRAVITY/VLTI; ESO eso2612. ~25.000 km/s (8,3 % de c) en el pericentro; P 8,69 a; a 83,0 mas = 687 UA; e 0,9825; pericentro 140 Rs ≈ 12 UA (1.780 M km; Saturno está a 9,5 UA). ScienceDaily (22-12) dice 24 UA: no cuadra con el artículo.
+- Precesión de Schwarzschild 1,9° por vuelta; vuelta completa ~1.630 años. Último paso 2023,12; próximo 2031,8.
+- Agujero negro 4,30 M de soles. Giro (spin) sin medir directamente; hacen falta dos órbitas.
+- Compañera: probable binaria rota por mareas; la otra expulsada, probablemente fuera de la galaxia (autores). Hipótesis S5-HVS1: arXiv 2607.22517, sin revisar.
+- 40.075 km / 25.000 = 1,6 s. 25.000 km/s = 90 M km/h.
+- Costas: Natural Earth 1:110m (dominio público), sin fronteras.

@@ -1,0 +1,9 @@
+import { THREE, W, H, TAU, clamp, mix, ss as SS, V, rng, G, COMMON, mat, add, VS } from './pro/gl.js';
+import { createPost } from './pro/post.js'; import { createCaptions } from './pro/captions.js';
+const WORDS = await (await fetch('words.json')).json(); const LAND = await (await fetch('land.json')).json(); const WS = i => WORDS[i].s, WE = i => WORDS[i].e; const DUR = +(WE(172)+.9).toFixed(2); const C = .10;
+const ss = x => { x = clamp(x); return x*x*(3-2*x); }, eo = x => 1-(1-clamp(x))**3, ei = x => clamp(x)**3, eio = x => { x = clamp(x); return x < .5 ? 4*x*x*x : 1-(-2*x+2)**3/2; }, seg = (t,a,b) => clamp((t-a)/(b-a));
+const T = { b: 1.75, cada: WS(8), tierra: WS(10), gal: WS(20), vlt: WS(30), quien: WS(36), bh: WS(40), cuatro: WS(44), orb: WS(54), cae: WS(60), pasa: WS(63), sale: WS(71)+.30, raro: WS(74), nunca: WS(77), curva: WS(82), orbita: WS(89), sola: WS(98), creen: WS(104), sep: WS(109), separo: WS(112), quedo: WS(114), lanzo: WS(118)+.15, volv: WS(123), anio: WS(127), reve: WS(133), algo: WS(135), vel: WS(141), q: WS(147), dime: WS(152), dia: WS(158), sig: WS(168) }; window.T = T;
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); renderer.setSize(W,H); renderer.setPixelRatio(1); renderer.outputColorSpace = THREE.LinearSRGBColorSpace; document.getElementById('stage').appendChild(renderer.domElement);
+const OX = document.getElementById('ov').getContext('2d'); const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(38,W/H,.05,1500), tgt = V(0,0,0);
+function look(p,q,fov = 38,roll = 0) { cam.position.set(...p); tgt.set(...q); cam.fov = fov; cam.up.set(Math.sin(roll),Math.cos(roll),0); cam.lookAt(tgt); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); }
+await Promise.all(['800 40px Mont','900 40px Mont','600 40px Inter','800 40px Bri'].map(f => document.fonts.load(f,'Aaéñ¿ÚÍ0−%.ª')));
