@@ -1,0 +1,3 @@
+- Schulze-Makuch y Finster, PNAS Nexus 6(1) pgag420 (EurekAlert 29-12-2026): Perspective; microbio HIPOTÉTICO a 1–2 mm bajo costra de sal translúcida con perclorato; activo < 100 h por año marciano (estimación para el lugar de Phoenix); UVC casi cero a esa profundidad; condiciones de humedad sobre todo de medianoche a 6:00, solo algunos soles; superficie de −150 a +25 °C.
+- Atacama: microbios dentro de nódulos de halita que toman agua del aire (Frontiers in Microbiology 2015, 10.3389/fmicb.2015.01035).
+- Lluvias en Atacama: 75–87 % de las especies desaparecidas; hipótesis sobre Viking (Sci. Reports 2018, PMC6232106). Solo en el comentario fijado.
